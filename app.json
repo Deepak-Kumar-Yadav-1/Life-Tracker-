@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "LifeTrack",
+    "slug": "lifetrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": { "backgroundColor": "#0B1020", "resizeMode": "contain" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.lifetrack.personal" },
+    "android": { "package": "com.lifetrack.personal", "adaptiveIcon": { "backgroundColor": "#0B1020" } },
+    "plugins": ["expo-sqlite", "expo-notifications"]
+  }
+}
